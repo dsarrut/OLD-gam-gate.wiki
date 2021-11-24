@@ -1,5 +1,3 @@
-### Current status
-
 The 'version' column indicates the tag with the last modification. 
 
 WIP = Work In Progress. 
