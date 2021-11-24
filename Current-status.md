@@ -30,11 +30,11 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | Physics| version | com |
 |----------|--|--|
 | G4 phys lists | 0.2.3 | Working. See [test013_phys_lists_1.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_1.py)
-| ion decay | 0.2.3 | Working. See [test013_phys_lists_3.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_3.py#L16)
-| production cuts | 0.2.3 | Working. See [test013_phys_lists_3.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_3.py#L20)
+| ion decay | 0.2.3 | Working. See [test013_phys_lists_3.py L16](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_3.py#L16)
+| production cuts | 0.2.3 | Working. See [test013_phys_lists_3.py L20](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_3.py#L20)
 | other cuts | | TODO
 | biased cross section | | TODO
-| split, Russian Roulette || TODO ; available to G4 call : [test019_linac_phsp_base.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test019_linac_phsp_base.py#L95)
+| split, Russian Roulette || TODO ; available to G4 call : [test019_linac_phsp_base.py L95](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test019_linac_phsp_base.py#L95)
 | entanglement || TODO
 | optical || TODO
 | polarization || TODO
@@ -44,8 +44,15 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 ----
 | Source| version | com |
 |----------|--|--|
-
-
+| Generic (simple) | 0.2.3 | See [test010_generic_source.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test010_generic_source.py)
+| Voxelized | 0.2.3 | See [test021_voxel_source.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test021_voxel_source.py)
+| activity half life | 0.2.3 | See [test022_half_life.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test022_half_life.py)
+| e- F18 spectra | 0.2.3 | First version [test018_pet.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test018_pet.py)
+| other e- spectra || TODO
+| analytic Y90 || TODO
+| source motion || TODO
+| source confine | 0.2.3 | See [test010_generic_source_confine.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test010_generic_source_confine.py)
+| GAN source || TODO
 
 
 ----
