@@ -1,6 +1,23 @@
-Current status
+### Current status
 
-The 'version' column indicates the tag with the last modification.
+The 'version' column indicates the tag with the last modification. 
+
+WIP = Work In Progress. 
+
+There are 5 sections: General, Geometry, Physics, Source, Actors. 
+
+---- 
+
+
+| General| version | com |
+|----------|--|--|
+| time slicing | 0.2.3 | working see [test006_runs.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test006_runs.py#L73)
+| rnd engine | 0.2.3 | only MersenneTwister, auto or fixed seed [test004_simple.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test004_simple.py#L29)
+| qt visu | 0.2.3 | ok osx ; on Linux, only with develop install, not with pip :warning: 
+| log during running | WIP | with 'ftm' lib, see [log function](https://github.com/dsarrut/gam-g4/blob/master/gam_g4/gam_lib/GamHelpers.txx)
+| convert macros  | | TODO (convert old GATE macro to new python-gate ?)
+
+---- 
 
 | Geometry| version | com |
 |----------|--|--|
@@ -9,4 +26,26 @@ The 'version' column indicates the tag with the last modification.
 | Voxelized volumes | 0.2.3 | Read from mhd, generic pixel value to material conversion. See [test009_voxels.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test009_voxels.py)
 | Boolean vol | 0.2.3 | Working. See [test016_bool_volumes.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test016_bool_volumes.py).
 | STL vol| | not yet
-| Motion | | not yet
+
+
+----
+| Physics| version | com |
+|----------|--|--|
+
+
+
+----
+| Source| version | com |
+|----------|--|--|
+
+
+
+
+----
+| Actors (scorers)| version | com |
+|----------|--|--|
+
+
+
+
+
