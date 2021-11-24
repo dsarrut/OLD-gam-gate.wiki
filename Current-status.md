@@ -58,7 +58,9 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 ----
 | Actors (scorers)| version | com |
 |----------|--|--|
-
+| SimulationStatisticsActor | 0.2.3 | [test004_simulation_stats_actor.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test004_simulation_stats_actor.py)
+| DoseActor | 0.2.3 | Basic version (no uncertainty), [test008_dose_actor.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test008_dose_actor.py)
+| multiple attach | 0.2.3
 
 
 
