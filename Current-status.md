@@ -29,7 +29,16 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 ----
 | Physics| version | com |
 |----------|--|--|
-
+| G4 phys lists | 0.2.3 | Working. See [test013_phys_lists_1.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_1.py)
+| ion decay | 0.2.3 | Working. See [test013_phys_lists_3.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_3.py#L16)
+| production cuts | 0.2.3 | Working. See [test013_phys_lists_3.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_3.py#L20)
+| other cuts | | TODO
+| biased cross section | | TODO
+| split, Russian Roulette || TODO ; available to G4 call : [test019_linac_phsp_base.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test019_linac_phsp_base.py#L95)
+| entanglement || TODO
+| optical || TODO
+| polarization || TODO
+| DNA, bio || TODO
 
 
 ----
