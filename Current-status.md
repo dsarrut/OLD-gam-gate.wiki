@@ -60,7 +60,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | Actors (scorers)| version | com |
 |----------|--|--|
 | SimulationStatisticsActor | 0.2.3 | [test004_simulation_stats_actor.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test004_simulation_stats_actor.py)
-| DoseActor | 0.2.3 | Basic version (no uncertainty), [test008_dose_actor.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test008_dose_actor.py)
+| DoseActor | 0.2.3 | Basic version (with uncertainty), [test008_dose_actor.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test008_dose_actor.py)
 | multiple attach | 0.2.3 | Actors can be triggered from several volumes [test025_hits_collection.py L90](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test025_hits_collection.py#L90)
 | PhaseSpaceActor |0.2.3| Started, WIP [test019_linac_phsp_base.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test019_linac_phsp_base.py) ; to be merged with HitsCollection ?
 | HitsCollectionActor |0.2.3| Started, WIP. [test025_hits_collection.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test025_hits_collection.py)
