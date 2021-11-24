@@ -34,7 +34,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | production cuts | 0.2.3 | Working. See [test013_phys_lists_3.py L20](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_3.py#L20)
 | other cuts | | TODO
 | biased cross section | | TODO
-| split, Russian Roulette || TODO ; available to G4 call : [test019_linac_phsp_base.py L95](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test019_linac_phsp_base.py#L95)
+| split, Russian Roulette || TODO ; available with G4 macros : [test019_linac_phsp_base.py L95](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test019_linac_phsp_base.py#L95)
 | entanglement || TODO
 | optical || TODO
 | polarization || TODO
