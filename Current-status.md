@@ -9,7 +9,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 
 | General| version | com |
 |----------|--|--|
-| time slicing | 0.2.3 | working see [test006_runs.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test006_runs.py#L73)
+| time slicing | 0.2.3 | Working,  see [test006_runs.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test006_runs.py#L73)
 | rnd engine | 0.2.3 | only MersenneTwister, auto or fixed seed [test004_simple.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test004_simple.py#L29)
 | qt visu | 0.2.3 | ok osx ; on Linux, only with develop install, not with pip :warning: 
 | log during running | WIP | with 'ftm' lib, see [log function](https://github.com/dsarrut/gam-g4/blob/master/gam_g4/gam_lib/GamHelpers.txx)
